@@ -2,7 +2,7 @@ with open('input.txt', 'r') as f:
     data = f.read().splitlines()
 
 seed = data[0].split(' ')[-1]
-seedn = list(range(0, len(seed)))
+# seedn = list(range(0, len(seed)))
 p_start = int(data[1].split(' ')[-1])
 p_len = int(data[2].split(' ')[-1])
 
